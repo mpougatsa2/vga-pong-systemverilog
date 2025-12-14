@@ -1,0 +1,16 @@
+# Vivado
+.vivado/
+*.jou
+*.log
+*.str
+*.pb
+*.hw
+*.cache
+*.runs
+*.ip_user_files
+*.xpr
+
+# Simulation
+work/
+*.wlf
+*.vcd
